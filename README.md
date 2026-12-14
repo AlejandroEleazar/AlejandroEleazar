@@ -2,10 +2,6 @@
   <img src="banner.png" width="100%" alt="Hi, I'm Alejandro">
 </p>
 
-<h2>
-  Hi There, I'm Alejandro!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h2>
 
 ## 💫 &nbsp;About me
 - 📖 Studying DAM 📖
@@ -44,5 +40,9 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact:...
+<h2>
+  Hi There, I'm Alejandro!
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+</h2>
 
 -->
