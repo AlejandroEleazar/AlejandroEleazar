@@ -2,7 +2,7 @@
   <img src="banner.png" width="100%" alt="Hi, I'm Alejandro">
 </p>
 
-# Hi, I'm Alejandro 👋
+## Hi, I'm Alejandro 👋
 
 ## 💫 &nbsp;About me
 - 📖 Studying DAM 📖
