@@ -2,6 +2,10 @@
   <img src="banner.png" width="100%" alt="Hi, I'm Alejandro">
 </p>
 
+<h1>
+  Hi There I'm Alegro!
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+</h1>
 
 ## 💫 &nbsp;About me
 - 📖 Studying DAM 📖
