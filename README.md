@@ -3,7 +3,6 @@
 </p>
 
 # Hi, I'm Alejandro 👋
----
 
 ## 💫 &nbsp;About me
 - 📖 Studying DAM 📖
